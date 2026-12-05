@@ -6,8 +6,8 @@ on:
     branches: [main, next, v4]
   workflow_dispatch:
     inputs:
-      pr_number:
-        description: 'PR number to label'
+      pr_number: V5
+      description: 'PR number to label'
         required: true
         type: string
 
